@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Corner Store</title>
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#182b3a,#e8eef2);--bg:light-dark(#f3f6f7,#14202a);--tag:light-dark(#ffe45c,#6b5a00)}
+body{font:16px/1.5 "Trebuchet MS",sans-serif;background:var(--bg);color:var(--ink);max-width:54rem;margin:auto;padding:1rem}
+header,nav,.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:space-between}
+header{border-bottom:4px solid var(--ink)}h1{font-size:2.2rem;margin:.3rem 0}
+.row{border-bottom:1px dashed;padding:.8rem 0}.price{background:var(--tag);padding:.1rem .6rem;font-weight:bold}
+input,button,select{font:inherit;padding:.4rem .7rem}#msg{font-weight:bold;min-height:1.5em}
+</style>
+<header><h1>Corner Store</h1><nav id="nav"></nav></header><p id="msg" role="status"></p><main id="main"></main>
+<script src="app.js"></script></html>
